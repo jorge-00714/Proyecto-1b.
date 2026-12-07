@@ -71,9 +71,19 @@
     </section>
     <section id="resultados">
       <h2>Análisis de resultados</h2>
+      <p>Se ejecutaron los diez casos manuales de cada problema: los veinte resultados coincidieron con los cálculos previos.</p>
+      <h3>Problema financiero-lógico</h3>
+      <p>Las cuatro combinaciones de las condiciones cubrieron la tabla de verdad completa: ambas verdaderas produjeron 0%, una verdadera produjo 8% y ambas falsas produjeron 16%. Las entradas no válidas se rechazaron antes de calcular la tasa.</p>
+      <p><a href="problemas/problema-1/README.md">Procedimiento del problema 1</a> · <a href="problemas/problema-1/pruebas/casos-prueba.md">Resultados de sus diez pruebas</a></p>
+      <h3>Problema geométrico-vectorial</h3>
+      <p>Los casos con coordenadas negativas, decimales, desplazamiento en un solo eje y puntos coincidentes confirmaron el cálculo de ambos incrementos. La distancia fue siempre no negativa; para la diagonal unitaria, el programa mostró √2 redondeado a seis decimales (1.414214). Los valores no finitos se rechazaron.</p>
+      <p><a href="problemas/problema-2/README.md">Procedimiento del problema 2</a> · <a href="problemas/problema-2/pruebas/casos-prueba.md">Resultados de sus diez pruebas</a></p>
+      <h3>Dificultades y limitaciones</h3>
+      <p>Fue necesario distinguir las cuatro combinaciones lógicas y conservar el signo de cada incremento, aunque la magnitud de la distancia no tenga signo. También se definió una precisión de seis decimales para comparar resultados reales. La solución financiera informa únicamente el porcentaje, no el precio final; la geométrica trabaja en dos dimensiones y presenta los resultados redondeados. Las comprobaciones documentadas son manuales, no una suite automatizada.</p>
     </section>
     <section id="conclusion">
       <h2>Conclusión</h2>
+      <p>Las pruebas respaldan que los programas cumplen su objetivo: aplicar de forma consistente las reglas fiscales dadas y calcular el desplazamiento y la distancia entre dos puntos. La tabla lógica completa y los casos geométricos de distintos signos y valores muestran que las condiciones y fórmulas se aplican correctamente dentro de los límites descritos. El resultado es una solución verificable y documentada, con sus alcances y limitaciones explícitos.</p>
     </section>
   </main>
   <footer>
