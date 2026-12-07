@@ -4,14 +4,14 @@
 
 **Responsable de las tareas:** Jorgue Luis Alvarado Sanchez (`jorge-00714`)
 
-T03 se integró mediante el PR #3. GitHub no registra una revisión en ese PR; los cambios T04–T16 siguen en ramas locales. `OswaldoSoma03` es el revisor indicado para los PR pendientes. T01 y T02 también se integraron sin revisiones registradas.
+T03 se integró mediante el PR #3. La rama de T04 ya está publicada, pero su PR está pendiente de creación; T05–T16 siguen en ramas locales. `OswaldoSoma03` es el revisor indicado para los PR pendientes. T01 y T02 también se integraron sin revisiones registradas.
 
 | ID | Rama | Tarea y entregable | Depende de | Responsable / GitHub | Revisor | Estado | Pull Request |
 |---|---|---|---|---|---|---|---|
 | T01 | `organizacion/asignaciones` | Crear `TAREAS.md`, acordar responsables y revisores, incorporar la guía en `docs/`. | — | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada | [PR #1](https://github.com/jorge-00714/Proyecto-1b./pull/1) |
 | T02 | `estructura/base` | Crear la base de archivos, `.gitignore` e `index.html` mínimo. | T01 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada | [PR #2](https://github.com/jorge-00714/Proyecto-1b./pull/2) |
 | T03 | `web/planteamiento` | Completar título, objetivo y problemática en `index.html`. | T02 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada (sin revisión) | [PR #3](https://github.com/jorge-00714/Proyecto-1b./pull/3) |
-| T04 | `web/metodologia` | Explicar análisis, programación, pruebas y colaboración en `index.html`. | T03 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | `OswaldoSoma03` | En proceso (local) | Pendiente de publicar |
+| T04 | `web/metodologia` | Explicar análisis, programación, pruebas y colaboración en `index.html`. | T03 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | `OswaldoSoma03` | Rama publicada; PR pendiente | Pendiente de crear |
 | T05 | `web/integrantes` | Agregar tabla con los datos del integrante, fotografía y página personal. | T04 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | `OswaldoSoma03` | En proceso (local) | Pendiente de publicar |
 | T06 | `java/problema-1` | Agregar y comprobar la solución Java del problema 1. | T02 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | `OswaldoSoma03` | En proceso (local) | Pendiente de publicar |
 | T07 | `docs/problema-1` | Documentar enunciado, procedimiento, ejemplo e instrucciones del problema 1. | T06 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | `OswaldoSoma03` | En proceso (local) | Pendiente de publicar |
