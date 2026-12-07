@@ -22,7 +22,8 @@ Desarrollar y documentar dos programas Java: uno que determine una tasa fiscal c
 - [Problema 2: descripción y ejecución](problemas/problema-2/README.md)
 - [Problema 2: código Java](problemas/problema-2/src/Problema2.java)
 - [Problema 2: diez pruebas manuales](problemas/problema-2/pruebas/casos-prueba.md)
-- [Espacio para la presentación final](presentacion/README.md) (el PDF está pendiente)
+- [Presentación final en PDF](presentacion/presentacion.pdf)
+- [Detalles de la presentación](presentacion/README.md)
 
 ## Publicación
 
@@ -32,4 +33,4 @@ Desarrollar y documentar dos programas Java: uno que determine una tasa fiscal c
 
 ## Estado
 
-Los programas y las veinte pruebas manuales están preparados. La publicación del sitio, el PDF de la presentación y la revisión por otra persona siguen pendientes antes de considerar finalizada la entrega.
+Los programas, las veinte pruebas manuales y la presentación están preparados. Falta integrar los Pull Requests pendientes y habilitar GitHub Pages; la cuenta revisora autorizada por la coordinación debe registrar sus revisiones en GitHub.
