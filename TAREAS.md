@@ -25,7 +25,7 @@ Los PR #1–#16 están integrados en `main`. T13 se integró mediante el PR #15.
 | T13 | `web/estilos` | Completar estilos, legibilidad y revisión de enlaces e imágenes. | T12 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | `jorge-00714` (autorizado; revisión no registrada) | Integrada | [PR #15](https://github.com/jorge-00714/Proyecto-1b./pull/15) |
 | T14 | `docs/presentacion` | Preparar el PDF de la presentación y ensayar la exposición de doce minutos. | T12 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | `jorge-00714` (autorizado) | PDF agregado; PR pendiente | Pendiente |
 | T15 | `docs/portada-repo` | Completar `README.md` con resumen, integrantes y enlaces a los entregables. | T13, T14 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | `jorge-00714` (autorizado) | README actualizado; esperar integración de T14 | Pendiente |
-| T16 | `revision/final` | Revisar la entrega, corregir pendientes y registrar la revisión en `docs/revision-final.md`. | T15 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | `jorge-00714` (autorizado) | Pendiente: esperar T15 | Pendiente |
+| T16 | `revision/final` | Revisar la entrega, corregir pendientes y registrar la revisión en `docs/revision-final.md`. | T15 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | `jorge-00714` (autorizado) | Pendiente: integrar T15 y verificar Pages | Pendiente |
 
 ## Publicación y exposición
 
