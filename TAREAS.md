@@ -6,7 +6,7 @@
 
 **Revisor propuesto para los PR pendientes:** `OswaldoSoma03`
 
-Los PR #3 y #4 están integrados en `main`, pero GitHub no registra revisiones independientes para ellos. T05, T06 y T09 tienen ramas publicadas; sus Pull Requests aún están pendientes de creación.
+Los PR #1–#12 están integrados en `main`, sin revisiones independientes registradas. La rama de T12 está publicada y su PR está pendiente; T13–T16 esperan sus dependencias.
 
 | ID | Rama | Tarea y entregable | Depende de | Responsable / GitHub | Revisor | Estado | Pull Request |
 |---|---|---|---|---|---|---|---|
@@ -14,14 +14,14 @@ Los PR #3 y #4 están integrados en `main`, pero GitHub no registra revisiones i
 | T02 | `estructura/base` | Crear la base de archivos, `.gitignore` e `index.html` mínimo. | T01 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada (sin revisión registrada) | [PR #2](https://github.com/jorge-00714/Proyecto-1b./pull/2) |
 | T03 | `web/planteamiento` | Completar título, objetivo y problemática en `index.html`. | T02 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada (sin revisión registrada) | [PR #3](https://github.com/jorge-00714/Proyecto-1b./pull/3) |
 | T04 | `web/metodologia` | Explicar análisis, programación, pruebas y colaboración en `index.html`. | T03 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada (sin revisión registrada) | [PR #4](https://github.com/jorge-00714/Proyecto-1b./pull/4) |
-| T05 | `web/integrantes` | Agregar tabla con los datos del integrante, fotografía y página personal. | T04 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Propuesto: `OswaldoSoma03` | Rama publicada; PR pendiente | Pendiente |
-| T06 | `java/problema-1` | Agregar y comprobar la solución Java del problema 1. | T02 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Propuesto: `OswaldoSoma03` | Rama publicada; PR pendiente | Pendiente |
-| T07 | `docs/problema-1` | Documentar enunciado, procedimiento, ejemplo e instrucciones del problema 1. | T06 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Propuesto: `OswaldoSoma03` | Pendiente: esperar integración de T06 | Pendiente |
-| T08 | `pruebas/problema-1` | Calcular y ejecutar diez casos manuales del problema 1. | T06 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Propuesto: `OswaldoSoma03` | Pendiente: esperar integración de T06 | Pendiente |
-| T09 | `java/problema-2` | Agregar y comprobar la solución Java del problema 2. | T02 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Propuesto: `OswaldoSoma03` | Rama publicada; PR pendiente | Pendiente |
-| T10 | `docs/problema-2` | Documentar enunciado, procedimiento, ejemplo e instrucciones del problema 2. | T09 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Propuesto: `OswaldoSoma03` | Pendiente: esperar integración de T09 | Pendiente |
-| T11 | `pruebas/problema-2` | Calcular y ejecutar diez casos manuales del problema 2. | T09 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Propuesto: `OswaldoSoma03` | Pendiente: esperar integración de T09 | Pendiente |
-| T12 | `web/resultados` | Agregar análisis de resultados y conclusión sustentados en las pruebas. | T05, T07, T08, T10, T11 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Propuesto: `OswaldoSoma03` | Pendiente: esperar requisitos | Pendiente |
+| T05 | `web/integrantes` | Agregar tabla con los datos del integrante, fotografía y página personal. | T04 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada (sin revisión registrada) | [PR #5](https://github.com/jorge-00714/Proyecto-1b./pull/5) |
+| T06 | `java/problema-1` | Agregar y comprobar la solución Java del problema 1. | T02 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada (sin revisión registrada) | [PR #6](https://github.com/jorge-00714/Proyecto-1b./pull/6) |
+| T07 | `docs/problema-1` | Documentar enunciado, procedimiento, ejemplo e instrucciones del problema 1. | T06 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada (sin revisión registrada) | [PR #9](https://github.com/jorge-00714/Proyecto-1b./pull/9) |
+| T08 | `pruebas/problema-1` | Calcular y ejecutar diez casos manuales del problema 1. | T06 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada (sin revisión registrada) | [PR #10](https://github.com/jorge-00714/Proyecto-1b./pull/10) |
+| T09 | `java/problema-2` | Agregar y comprobar la solución Java del problema 2. | T02 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada (sin revisión registrada) | [PR #7](https://github.com/jorge-00714/Proyecto-1b./pull/7) |
+| T10 | `docs/problema-2` | Documentar enunciado, procedimiento, ejemplo e instrucciones del problema 2. | T09 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada (sin revisión registrada) | [PR #11](https://github.com/jorge-00714/Proyecto-1b./pull/11) |
+| T11 | `pruebas/problema-2` | Calcular y ejecutar diez casos manuales del problema 2. | T09 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada (sin revisión registrada) | [PR #12](https://github.com/jorge-00714/Proyecto-1b./pull/12) |
+| T12 | `web/resultados` | Agregar análisis de resultados y conclusión sustentados en las pruebas. | T05, T07, T08, T10, T11 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Propuesto: `OswaldoSoma03` | Rama publicada; PR pendiente | Pendiente |
 | T13 | `web/estilos` | Completar estilos, legibilidad y revisión de enlaces e imágenes. | T12 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Propuesto: `OswaldoSoma03` | Pendiente: esperar T12 | Pendiente |
 | T14 | `docs/presentacion` | Preparar el PDF de la presentación y ensayar la exposición de doce minutos. | T12 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Propuesto: `OswaldoSoma03` | Pendiente: agregar PDF y esperar T12 | Pendiente |
 | T15 | `docs/portada-repo` | Completar `README.md` con resumen, integrantes y enlaces a los entregables. | T13, T14 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Propuesto: `OswaldoSoma03` | Pendiente: esperar T13 y T14 | Pendiente |
@@ -39,6 +39,6 @@ Los PR #3 y #4 están integrados en `main`, pero GitHub no registra revisiones i
 ## Notas de seguimiento
 
 - La guía está redactada para equipos de cinco o seis personas; confirmar con la coordinación que se acepta la modalidad individual.
-- Los PR #3 y #4 fueron abiertos e integrados por `OswaldoSosma03`, sin revisiones registradas. El usuario propuesto como revisor, `OswaldoSoma03`, se escribe distinto; confirmar cuenta e identidad.
+- Los PR #3–#12 fueron abiertos e integrados por `OswaldoSosma03`, sin revisiones registradas. El usuario propuesto como revisor, `OswaldoSoma03`, se escribe distinto; confirmar cuenta e identidad.
 - No marcar una tarea como revisada sin una revisión de otra persona registrada en GitHub.
 - Las actualizaciones de este registro deben realizarse en una rama de seguimiento y un Pull Request dedicado.
