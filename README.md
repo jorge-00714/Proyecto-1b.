@@ -28,7 +28,7 @@ Desarrollar y documentar dos programas Java: uno que determine una tasa fiscal c
 ## Publicación
 
 - **Repositorio:** [jorge-00714/Proyecto-1b.](https://github.com/jorge-00714/Proyecto-1b.)
-- **Página del proyecto (GitHub Pages):** pendiente de habilitar y confirmar en la configuración del repositorio.
+- **Página del proyecto (GitHub Pages):** [SimuVector-TIC](https://jorge-00714.github.io/Proyecto-1b./).
 - **Página personal del integrante:** [Practica-Tics](https://jorge-00714.github.io/Practica-Tics/).
 
 ## Estado
