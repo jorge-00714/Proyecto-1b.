@@ -6,7 +6,7 @@
 
 **Revisor propuesto para los PR pendientes:** `OswaldoSoma03`
 
-Los PR #1–#13 están integrados en `main`, sin revisiones independientes registradas. T13 tiene su rama publicada y su PR está pendiente. T14 requiere el PDF final de la presentación.
+Los PR #1–#15 están integrados en `main`, sin revisiones independientes registradas. T14 requiere el PDF final de la presentación antes de continuar con T15.
 
 | ID | Rama | Tarea y entregable | Depende de | Responsable / GitHub | Revisor | Estado | Pull Request |
 |---|---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Los PR #1–#13 están integrados en `main`, sin revisiones independientes regis
 | T10 | `docs/problema-2` | Documentar enunciado, procedimiento, ejemplo e instrucciones del problema 2. | T09 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada (sin revisión registrada) | [PR #11](https://github.com/jorge-00714/Proyecto-1b./pull/11) |
 | T11 | `pruebas/problema-2` | Calcular y ejecutar diez casos manuales del problema 2. | T09 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada (sin revisión registrada) | [PR #12](https://github.com/jorge-00714/Proyecto-1b./pull/12) |
 | T12 | `web/resultados` | Agregar análisis de resultados y conclusión sustentados en las pruebas. | T05, T07, T08, T10, T11 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada (sin revisión registrada) | [PR #13](https://github.com/jorge-00714/Proyecto-1b./pull/13) |
-| T13 | `web/estilos` | Completar estilos, legibilidad y revisión de enlaces e imágenes. | T12 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Propuesto: `OswaldoSoma03` | Rama publicada; PR pendiente | Pendiente |
+| T13 | `web/estilos` | Completar estilos, legibilidad y revisión de enlaces e imágenes. | T12 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada (sin revisión registrada) | [PR #15](https://github.com/jorge-00714/Proyecto-1b./pull/15) |
 | T14 | `docs/presentacion` | Preparar el PDF de la presentación y ensayar la exposición de doce minutos. | T12 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Propuesto: `OswaldoSoma03` | Pendiente: falta el PDF final | Pendiente |
 | T15 | `docs/portada-repo` | Completar `README.md` con resumen, integrantes y enlaces a los entregables. | T13, T14 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Propuesto: `OswaldoSoma03` | Pendiente: esperar T13 y T14 | Pendiente |
 | T16 | `revision/final` | Revisar la entrega, corregir pendientes y registrar la revisión en `docs/revision-final.md`. | T15 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Propuesto: `OswaldoSoma03` | Pendiente: esperar T15 | Pendiente |
@@ -39,6 +39,6 @@ Los PR #1–#13 están integrados en `main`, sin revisiones independientes regis
 ## Notas de seguimiento
 
 - La guía está redactada para equipos de cinco o seis personas; confirmar con la coordinación que se acepta la modalidad individual.
-- Los PR #3–#13 fueron abiertos e integrados por `OswaldoSosma03`, sin revisiones registradas. El usuario propuesto como revisor, `OswaldoSoma03`, se escribe distinto; confirmar cuenta e identidad.
+- Los PR #3–#15 fueron abiertos e integrados por `OswaldoSosma03`, sin revisiones registradas. El usuario propuesto como revisor, `OswaldoSoma03`, se escribe distinto; confirmar cuenta e identidad.
 - No marcar una tarea como revisada sin una revisión de otra persona registrada en GitHub.
 - Las actualizaciones de este registro deben realizarse en una rama de seguimiento y un Pull Request dedicado.
