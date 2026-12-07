@@ -1,23 +1,21 @@
 # Revisión final
 
-**Estado: pendiente de cierre.** T03 está integrada mediante el PR #3, pero ese PR no registra revisión. La rama T04 está publicada sin PR; T05–T16 continúan locales y ninguna está integrada en `main`.
+**Estado: pendiente de integración y publicación.** La revisión final debe repetirse desde `main` después de integrar T14 y T15 y habilitar GitHub Pages.
 
 ## Comprobaciones realizadas
 
-- T01 y T02 constan como integradas en `main` mediante los PR #1 y #2.
-- T03 se integró mediante el [PR #3](https://github.com/jorge-00714/Proyecto-1b./pull/3), sin revisión registrada; el autor del PR también lo integró.
-- La rama `web/metodologia` de T04 ya está en GitHub; queda crear el PR y solicitar una revisión independiente.
-- Los dos programas Java compilaron con `javac` y se ejecutaron con entradas de ejemplo.
-- Se ejecutaron los diez casos manuales de cada problema: 20 de 20 resultados coincidieron con los cálculos esperados, incluidos los casos de validación.
-- La página del proyecto tiene identificadores únicos y sus enlaces e imágenes locales existen.
-- Se agregó la fotografía y se registró la página personal proporcionada.
+- Los PR #1–#16 están integrados en `main`; T13 se integró mediante el PR #15.
+- Ambos programas Java compilaron y los veinte casos manuales documentados pasaron en las comprobaciones anteriores.
+- La página del proyecto ya presenta únicamente a Jorgue Luis Alvarado Sanchez.
+- La rama `docs/presentacion` incluye el PDF recibido y elimina los cinco archivos `.gitkeep`.
+- La rama `docs/portada-repo` deja a Jorge como único integrante del README y enlaza la presentación PDF.
 
 ## Pendientes antes de cerrar
 
-- Crear el PR de T04 y abrir los Pull Requests posteriores respetando las dependencias; solicitar revisión a una persona distinta del autor.
-- Agregar el archivo final `presentacion/presentacion.pdf` y ensayar la exposición de doce minutos.
-- Habilitar GitHub Pages para el proyecto y registrar la URL publicada en `README.md` y `TAREAS.md`.
-- Volver a comprobar los entregables desde `main` y la página ya publicada después de las integraciones.
-- Confirmar con la coordinación que se acepta la modalidad individual: la guía describe equipos de cinco o seis personas y solicita revisión por otra persona.
+1. Integrar primero el PR de `docs/presentacion` y después el de `docs/portada-repo`.
+2. Habilitar GitHub Pages desde la configuración del repositorio y confirmar que el sitio y sus enlaces cargan desde `main`.
+3. Volver a comprobar la página, los enlaces locales, el PDF y el estado del repositorio después de las integraciones.
+4. Registrar las revisiones en GitHub usando la cuenta `jorge-00714`, autorizada por la coordinación. No marcar una revisión como realizada antes de que aparezca en GitHub; esa cuenta no puede aprobar PRs que abrió ella misma.
+5. Confirmar con la coordinación la aceptación de la modalidad individual y ensayar la exposición de doce minutos.
 
 Hasta completar estos puntos, la entrega no se considera finalizada.
