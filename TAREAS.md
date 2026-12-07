@@ -4,13 +4,13 @@
 
 **Responsable de las tareas:** Jorgue Luis Alvarado Sanchez (`jorge-00714`)
 
-Los cambios T03–T16 están confirmados localmente. `OswaldoSoma03` es el revisor indicado para los PR pendientes. T01 y T02 ya se integraron mediante los PR indicados, pero GitHub no registra revisiones en ellos.
+T03 se integró mediante el PR #3. GitHub no registra una revisión en ese PR; los cambios T04–T16 siguen en ramas locales. `OswaldoSoma03` es el revisor indicado para los PR pendientes. T01 y T02 también se integraron sin revisiones registradas.
 
 | ID | Rama | Tarea y entregable | Depende de | Responsable / GitHub | Revisor | Estado | Pull Request |
 |---|---|---|---|---|---|---|---|
 | T01 | `organizacion/asignaciones` | Crear `TAREAS.md`, acordar responsables y revisores, incorporar la guía en `docs/`. | — | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada | [PR #1](https://github.com/jorge-00714/Proyecto-1b./pull/1) |
 | T02 | `estructura/base` | Crear la base de archivos, `.gitignore` e `index.html` mínimo. | T01 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada | [PR #2](https://github.com/jorge-00714/Proyecto-1b./pull/2) |
-| T03 | `web/planteamiento` | Completar título, objetivo y problemática en `index.html`. | T02 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | `OswaldoSoma03` | En proceso (local) | Pendiente de publicar |
+| T03 | `web/planteamiento` | Completar título, objetivo y problemática en `index.html`. | T02 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | Sin revisión registrada | Integrada (sin revisión) | [PR #3](https://github.com/jorge-00714/Proyecto-1b./pull/3) |
 | T04 | `web/metodologia` | Explicar análisis, programación, pruebas y colaboración en `index.html`. | T03 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | `OswaldoSoma03` | En proceso (local) | Pendiente de publicar |
 | T05 | `web/integrantes` | Agregar tabla con los datos del integrante, fotografía y página personal. | T04 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | `OswaldoSoma03` | En proceso (local) | Pendiente de publicar |
 | T06 | `java/problema-1` | Agregar y comprobar la solución Java del problema 1. | T02 | Jorgue Luis Alvarado Sanchez / `jorge-00714` | `OswaldoSoma03` | En proceso (local) | Pendiente de publicar |
@@ -38,5 +38,6 @@ Los cambios T03–T16 están confirmados localmente. `OswaldoSoma03` es el revis
 
 - Se indicó modalidad individual, aunque la guía está redactada para equipos de cinco o seis personas; confirmar con la coordinación que esta modalidad se acepta.
 - El revisor indicado para los PR pendientes es `OswaldoSoma03`; confirmar su disponibilidad al abrir cada PR.
+- El PR #3 fue integrado por su propio autor y no tiene revisión registrada; la integración cumple la dependencia técnica de T04, pero no la revisión independiente requerida por la guía.
 - El estado “Integrada” se reserva para tareas incorporadas a `main`; los cambios locales no se consideran integrados.
 - El estado y enlace de cada tarea deberán actualizarse después de crear y revisar su Pull Request.
